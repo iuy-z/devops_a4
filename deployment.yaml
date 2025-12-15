@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: malware-detector
-          image: hamzashaukat078/cyberdef25-malware-detector:1.1
+          image: irum90/cyberdef25-malware-detector:1.1
           imagePullPolicy: Always
           command: ["/bin/sh", "-c"]
           args:
